@@ -1,0 +1,9 @@
+# VS Code local settings
+.vscode/
+*.code-workspace
+
+# Temporary build artifacts or local logs
+build/
+.pio/
+*.log
+.DS_Store
